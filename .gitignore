@@ -1,0 +1,38 @@
+# Build artifacts
+*.OBJ
+*.obj
+*.EXE
+*.exe
+*.TPU
+*.tpu
+*.MAP
+*.map
+*.LST
+*.lst
+
+# Turbo Pascal backups
+*.BAK
+*.bak
+*.PAS~
+*.ASM~
+*.TP
+*.DSK
+
+# Game save / high scores
+POLE.PIC
+pole.pic
+CRLF.COM
+POLE.LIB
+POLE.OVL
+POLE.FNT
+TURBO.TPL
+VC.*
+EGAVGA.BGI
+
+
+# Original binary for verification
+!ORIG.EXE
+
+# OS metadata
+.DS_Store
+Thumbs.db
